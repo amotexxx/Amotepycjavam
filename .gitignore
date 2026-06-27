@@ -1,0 +1,35 @@
+# Python 字节码缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# 模型权重（体积较大，按需上传；首次提交建议忽略，README 已说明如何重新训练生成）
+checkpoints/*.pt
+
+# 论文文档（按课程要求源码单独托管，论文不随代码上传）
+*.docx
+~$*.docx
+
+# 压缩包与临时文件
+*.zip
+*.rar
+*.7z
+人工智能.txt
+generate_paper.py
+
+# 论文配图临时目录（results/ 的重复副本，不上传）
+paper_images/
+
+# 系统/IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
